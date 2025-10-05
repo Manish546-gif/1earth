@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Barlow";
+    src: url(../public/Barlow-Regular.ttf);
+}
+@font-face {
+    font-family: "Grenda";
+    src: url(../public/Grenda-Regular.ttf);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: "Barlow", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Grenda', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}

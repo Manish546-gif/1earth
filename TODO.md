@@ -1,0 +1,13 @@
+- [x] Update AboutHero.jsx motion elements
+- [x] Update AboutPhilosophy.jsx motion elements
+- [x] Update AboutWork.jsx motion elements
+- [x] Update AboutVision.jsx motion elements
+- [x] Update AboutTeam.jsx motion elements
+- [x] Update AboutLandingImageSec.jsx motion elements
+- [x] Update ProjectHero.jsx motion elements
+- [x] Update ProjectPhilosophy.jsx motion elements
+- [x] Update ProjectDesign.jsx motion elements
+- [x] Update ProjectProjects.jsx motion elements
+- [x] Update ContactHero.jsx motion elements
+- [x] Update ContactGallery.jsx motion elements
+- [x] Update Conact.jsx motion elements
